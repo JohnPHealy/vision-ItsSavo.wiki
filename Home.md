@@ -19,4 +19,4 @@ Fixes:
 2.I changed moves some tiles and play tested my entire level to make sure every jump was possible and took out the pixel perfect jump and just made them challenging but not to the point of frustration (I think).
 3.I realised that for some reason that when I started the game the enemies would become invisible. I tried many times the fix this but couldn't get it to work so I had to chose to not use enemies in the game.
 4. I centered up the text as best as I could.
-![](https://discord.com/channels/@me/569101962545463326/839943134782685206)
+
